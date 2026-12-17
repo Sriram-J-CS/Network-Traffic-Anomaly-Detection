@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Runtime databases, logs, and generated reports (OPSEC / local telemetry)
+*.db
+*.sqlite
+*.sqlite3
+traffic_logs.db
+security_alerts_report.csv
+security_summary_report.txt
+*.log
+
+# Trained model artifacts (generated locally via ML Studio)
+*.joblib
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / Agent / OS artifacts
+.vscode/
+.idea/
+.freebuff/
+.DS_Store
+Thumbs.db

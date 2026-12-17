@@ -1,0 +1,37 @@
+{
+  "app_name": "NetSentinel AI",
+  "version": "1.0.0",
+  "theme": "dark_cyber_soc",
+  "window": {
+    "width": 1400,
+    "height": 900,
+    "title": "NetSentinel AI - Enterprise Real-Time Network Traffic Anomaly Detection"
+  },
+  "sniffer": {
+    "mode": "synthetic",
+    "interface": "auto",
+    "buffer_size": 1000,
+    "simulation_speed_ms": 200
+  },
+  "feature_extraction": {
+    "sliding_window_sec": 5,
+    "aggregation_interval_ms": 1000
+  },
+  "anomaly_detection": {
+    "active_algorithm": "IsolationForest",
+    "contamination": 0.08,
+    "z_score_threshold": 3.0,
+    "n_estimators": 100,
+    "sensitivity_multiplier": 1.0
+  },
+  "threat_thresholds": {
+    "ddos_pps_threshold": 500,
+    "port_scan_unique_ports": 12,
+    "syn_flood_ratio": 3.5,
+    "exfiltration_payload_entropy": 6.8
+  },
+  "database": {
+    "db_path": "traffic_logs.db",
+    "retention_days": 30
+  }
+}
